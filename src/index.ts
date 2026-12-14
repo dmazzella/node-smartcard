@@ -7,7 +7,7 @@ import { SCardError } from "./low-level/index.ts";
 export { Context, Card, ATR, Monitor, Scope, State, Share, Protocol, Disposition, Attribute, SCardError };
 export type { Status, CardStatus, SmartCardEvents } from "./types.ts";
 export type { AtrRendering } from "./atr.ts";
-export const version = "0.1.0";
+export const version = "0.1.1";
 export const scard = Object.freeze({ Context, Card, ATR, Monitor, Scope, State, Share, Protocol, Disposition, Attribute, version });
 export const smartcard = scard;
 export function Delay(milliseconds: number): Promise<void> {

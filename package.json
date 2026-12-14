@@ -1,6 +1,6 @@
 {
   "name": "@node-ctypes/smartcard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Typed portable PC/SC bindings and asynchronous smart card API powered by node-ctypes",
   "author": "Damiano Mazzella",
   "license": "MIT",
@@ -66,10 +66,10 @@
     "prepublishOnly": "npm test"
   },
   "dependencies": {
-    "node-ctypes": "^2.16.0"
+    "node-ctypes": "^2.18.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "typedoc": "^0.28.20",
     "typescript": "~6.0.3"
   }
